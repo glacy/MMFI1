@@ -43,9 +43,9 @@ exports:
 
 
 
-<!-- ```{include} ./solucion_ex1_t3_2026.md
+ ```{include} ./solucion_ex1_t3_2026.md
 
-``` -->
+``` 
 
 ```{raw} latex
 \newpage
@@ -59,9 +59,9 @@ exports:
 
 
 
-<!-- ```{include} ./solucion_ex2_t3_2026.md
+ ```{include} ./solucion_ex2_t3_2026.md
 
-``` -->
+``` 
 
 
 
@@ -78,6 +78,6 @@ exports:
 
 
 
-<!-- ```{include} ./solucion_ex3_t3_2026.md
+ ```{include} ./solucion_ex3_t3_2026.md
 
-``` -->
+``` 
