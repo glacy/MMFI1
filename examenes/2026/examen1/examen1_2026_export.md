@@ -2,7 +2,7 @@
 title: Examen  1
 description: Examen  1
 short_title: Examen  1
-author: ' '
+author: 'IF3602 - Métodos Matemáticos para Física e Ingeniería I'
 tags: [calculo, continuidad, teorema-divergencia, integrales-superficie, flujo, ley-gauss]
 keywords: [análisis, vectorial, nabla, rotacional, producto-vectorial, producto-escalar, teorema-divergencia, teorema-stokes, ley-gauss, ley-ampere]
 subject: IF3602 - II semestre 2026
