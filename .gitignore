@@ -27,7 +27,7 @@ node_modules/
 #tareas/2026/*/solucion*
 #tareas/2026/tarea3/solucion*
 examenes/2026/examen1_repo/*
-examenes/2026/examen3/solucion*
+#examenes/2026/examen3/solucion*
 #examenes/2026/examen3/*_e3.md
 #examenes/2026/examen3/*.pdf
 #examenes/2026/examen2/solucion*

@@ -45,9 +45,9 @@ exports:
 ```
 
 
-<!--  ```{include} ./solucion_ex1_e3.md
+  ```{include} ./solucion_ex1_e3.md
 
-```  -->
+```  
 
 
  ```{raw} latex
@@ -55,23 +55,10 @@ exports:
 
 ``` 
 
-<!-- ## Ejercicio 2 [35 puntos] -->
-
-
-<!-- ```{include} ./ex2_e3.md
-
-``` -->
-
-
-<!--  ```{include} ./solucion_ex2_e3.md
-
-```  -->
-
-
-<!--  ```{raw} latex
+```{raw} latex
 \newpage
 
-```  -->
+```  
 
 ## Ejercicio 2 [35 puntos]
 
@@ -81,9 +68,9 @@ exports:
 ```
 
 
-<!--  ```{include} ./solucion_ex3_e3.md
+  ```{include} ./solucion_ex3_e3.md
 
-```  -->
+```  
 
  ```{raw} latex
 \newpage
@@ -98,7 +85,7 @@ exports:
 ```
 
 
-<!--  ```{include} ./solucion_ex4_e3.md
+```{include} ./solucion_ex4_e3.md
 
-```  -->
+```  
 

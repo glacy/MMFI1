@@ -29,34 +29,15 @@ downloads:
 
 ````
 
-<!--  ````{solution} ex1_e3
+  ````{solution} ex1_e3
 :label: solucion-ex1_e3
 :class: dropdown
 
 ```{include} ./solucion_ex1_e3.md
 
 ```
-````   -->
+````   
 
-<!-- ## Ejercicio 2 [25 puntos] -->
-
-<!-- ````{exercise} 2
-:label: ex2_e3
-
-```{include} ./ex2_e3.md
-
-``` 
-
-```` -->
-
-<!-- ````{solution} ex2_e3
-:label: solucion-ex2_e3
-:class: dropdown
-
-```{include} ./solucion_ex2_e3.md
-
-```
-````   -->
 
 ## Ejercicio 2 [35 puntos]
 
@@ -69,14 +50,14 @@ downloads:
 
 ````
 
- <!-- ````{solution} ex3_e3
+  ````{solution} ex3_e3
 :label: solucion-ex3_e3
 :class: dropdown
 
 ```{include} ./solucion_ex3_e3.md
 
 ```
-````   -->
+````   
 
 ## Ejercicio 3 [35 puntos]
 
@@ -88,7 +69,7 @@ downloads:
 ```
 
 ````
-<!-- 
+ 
  ````{solution} ex4_e3
 :label: solucion-ex4_e3
 :class: dropdown
@@ -96,4 +77,4 @@ downloads:
 ```{include} ./solucion_ex4_e3.md
 
 ```
-```` -->   
+````    
